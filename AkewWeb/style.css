@@ -1,0 +1,52 @@
+body {
+    font-family: Poppins, Arial;
+    background: #eaeaea;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    width: 80%;
+    background: #fff;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #333;
+    color: #fff;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f4f4f4;
+}
+
+/* status warna */
+.tersedia {
+    color: green;
+    font-weight: bold;
+}
+
+.keluar {
+    color: red;
+    font-weight: bold;
+}
